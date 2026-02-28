@@ -1,0 +1,22 @@
+# PURPLE Controller 依赖包列表
+
+# 核心依赖
+pyautogui>=0.9.54          # 自动化鼠标键盘操作
+pycryptodome>=3.19.0       # AES-256-GCM 加密支持
+psutil>=5.9.6             # 进程管理和系统信息
+pygetwindow>=0.0.9        # 窗口绑定和管理（自动查找 PURPLE 窗口）
+
+# pygetwindow 的依赖
+pyrect>=0.2.0             # 矩形区域操作（pygetwindow 依赖）
+
+# 可选依赖（用于开发和调试）
+# pillow>=10.0.0          # 图像处理（pyautogui 已包含）
+# pyscreeze>=0.1.29       # 屏幕截图（pyautogui 已包含）
+# pymsgbox>=1.0.9         # 消息框（pyautogui 已包含）
+# pyperclip>=1.8.2        # 剪贴板操作（pyautogui 已包含）
+
+# 开发依赖（可选安装）
+# pytest>=7.4.0           # 单元测试框架
+# black>=23.0.0           # 代码格式化
+# pylint>=3.0.0           # 代码检查
+# mypy>=1.5.0             # 类型检查
